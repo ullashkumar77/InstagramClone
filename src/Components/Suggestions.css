@@ -1,0 +1,97 @@
+/* src/components/Suggestions.css */
+.suggestions-panel {
+  width: 319px;
+  padding-top: 28px;
+  flex-shrink: 0;
+}
+
+.suggestions-user,
+.suggestion-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.suggestions-user {
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+.suggestions-user img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.suggestion-row img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.suggestions-user-info,
+.suggestion-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+}
+
+.suggestions-user-info span,
+.suggestion-info span {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.suggestions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.suggestions-header span {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.suggestions-header button {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.suggestions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.suggestions-action {
+  color: var(--accent-blue);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.suggestions-action.following {
+  color: var(--text-secondary);
+}
+
+.suggestions-footer {
+  margin-top: 28px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 1160px) {
+  .suggestions-panel {
+    display: none;
+  }
+}
